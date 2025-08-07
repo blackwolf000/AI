@@ -5,7 +5,7 @@ Provides coding and debugging assistance in various programming languages
 """
 
 from typing import Dict, Any, Optional
-# Removed unused import 're' as it is not used in this module
+import re
 
 class CodeAssistant:
     """Handles coding and debugging assistance"""

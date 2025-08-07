@@ -5,7 +5,7 @@ Generates creative content including poems, ideas, and conceptual art
 """
 
 from typing import Dict, Any, Optional
-# Removed unused import 'random' as it is not used in this module
+import random
 
 class CreativeGenerator:
     """Handles creative content generation"""

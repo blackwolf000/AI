@@ -11,7 +11,7 @@ Follow these steps to upload your code to GitHub:
 ## Step 2: Create a New Repository on GitHub
 
 1. Log in to your GitHub account
-2. Click the "+" icon in the top right corner
+2. Click the "+" icon in the top right https://github.com/blackwolf000/AIcorner
 3. Select "New repository"
 4. Give your repository a name (e.g., "ai-chat-system")
 5. Optionally add a description

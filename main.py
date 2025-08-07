@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """
-Advanced AI Language Model
-==========================
-
+Advanced AI Language Model with Voice Capabilities
+==================================================
 A comprehensive AI system with capabilities including:
 - Multi-language text understanding and generation
 - Coding and debugging assistance
@@ -11,12 +10,14 @@ A comprehensive AI system with capabilities including:
 - Learning support
 - Real-time information retrieval
 - Creative task completion
+- Voice input/output (NEW)
 """
 
 import os
 import sys
 import json
 import logging
+import argparse
 from typing import Dict, Any, Optional
 from datetime import datetime
 
@@ -28,6 +29,12 @@ from ai_core.content_creator import ContentCreator
 from ai_core.learning_tutor import LearningTutor
 from ai_core.creative_generator import CreativeGenerator
 from ai_core.web_search import WebSearch
+
+# Import voice modules
+from voice_core.voice_config import VoiceConfig
+from voice_core.speech_recognizer import SpeechRecognizer
+from voice_core.tts_engine import TTSEngine
+from voice_core.voice_integration import VoiceIntegration
 
 # Configure logging
 logging.basicConfig(
